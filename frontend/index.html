@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-commerce Chatbot</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1 class="main-title">🛍️ AI E-commerce Assistant</h1>
+
+<div class="main-container">
+
+    <!-- CHAT SECTION -->
+    <div class="chat-section">
+
+        <div class="chat-header">
+            🤖 Shopping Assistant
+        </div>
+
+        <div id="chatbox"></div>
+
+        <div id="input-section">
+            <input id="userInput" placeholder="Ask about laptops, phones, etc...">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+
+    </div>
+
+
+    <!-- PRODUCT SECTION -->
+   <div class="product-section">
+
+<h2>🔎 Search Results</h2>
+<div id="searchProducts"></div>
+
+</div>
+
+</div>
+<div class="chat-toggle" onclick="toggleChat()">💬</div>
+<script src="chatbot.js"></script>
+
+</body>
+</html>
